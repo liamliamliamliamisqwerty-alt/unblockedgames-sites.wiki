@@ -31,4 +31,13 @@ https://ilovegdcolonge.decharacter.com/
 https://www.eduno.study/ password 8888
 https://quizlet.fun password 4444
 https://math-tutor.deepee.com/ best on in my opinion
-https://www.classlink.online/ pass word 0000
+https://www.classlink.online/ password 0000
+https://unpkg.com/opiumbest@1.0.1/index.svg
+https://andrewdavidsonphotography.com/
+https://angst.clawschools.org/
+https://cdn.jsdelivr.net/gh/lolration/svg/arctic.svg
+https://watermelon46.com/
+https://about.centrodiagnosticogenetico.com/
+https://www.kahoot.si/ password 2222
+https://bit.ly/nexlinkfinder link finder for it really use for if you have goguardian and ect..
+https://s3.amazonaws.com/lucidetutoring/index.html
