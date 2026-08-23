@@ -41,3 +41,6 @@ https://about.centrodiagnosticogenetico.com/
 https://www.kahoot.si/ password 2222
 https://bit.ly/nexlinkfinder link finder for it really use for if you have goguardian and ect..
 https://s3.amazonaws.com/lucidetutoring/index.html
+learninghowtousegoguardianai.b-cdn.net/
+test.networksolutionscenter.com/
+https://fordrodzinnawiezz.b-cdn.net/
