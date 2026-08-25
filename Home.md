@@ -44,3 +44,6 @@ https://s3.amazonaws.com/lucidetutoring/index.html
 learninghowtousegoguardianai.b-cdn.net/
 test.networksolutionscenter.com/
 https://fordrodzinnawiezz.b-cdn.net/
+https://www.classlink.online/
+https://gane-n-go.lovable.app/
+https://ovokee.sbs/
