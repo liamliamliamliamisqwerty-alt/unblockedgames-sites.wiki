@@ -18,6 +18,7 @@ https://math-tutor.deepee.com/
 LUCIDE
 https://andrewdavidsonphotography.com/
 https://s3.amazonaws.com/lucidetutoring/index.html
+https://s3.amazonaws.com/schoolsucks/index.html
 
 FROGIES ARCADE
 https://angst.clawschools.org/
@@ -45,3 +46,6 @@ http://kitebrowser.cfd/
 
 STRAWBERRY
 http://strobe.pisi.cat/
+
+GN-MATH
+https://[fra1.digitaloceanspaces.com/photoeditor/uploads/44d4fdeb2b904ebb9ea624ed11f5a6e5/0.upload.png](https://fra1.digitaloceanspaces.com/photoeditor/uploads/44d4fdeb2b904ebb9ea624ed11f5a6e5/0.upload.png)
