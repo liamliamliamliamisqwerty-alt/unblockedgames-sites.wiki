@@ -180,3 +180,6 @@ FERN
 [bullbestyoutuber.s3.us-east-1.amazonaws.com/index.html NEW](https://bullbestyoutuber.s3.us-east-1.amazonaws.com/index.html)
 [s3.amazonaws.com/onelastlink/index.html NE](https://s3.amazonaws.com/onelastlink/index.html)
 
+BURGER LAND
+https://esm.sh/burgerland@1.0.0/assets/index.html
+
